@@ -59,7 +59,7 @@ reducate-campus-copilot/
 
 ```bash
 # 1. Clone and create virtual environment
-git clone [https://github.com/Nischoy/reducate-campus-copilot.git](https://github.com/Nischoy/reducate-campus-copilot.git)
+git clone https://github.com/Nischoy/reducate-campus-copilot.git
 cd reducate-campus-copilot
 python -m venv .venv
 source .venv/Scripts/activate   # Windows Git Bash (or .\.venv\Scripts\Activate.ps1 in PowerShell)
@@ -77,7 +77,7 @@ python src/ingest.py
 python app.py
 ```
 
-Open **`http://127.0.0.1:7860`** in your browser. Turn **Wi-Fi off** to verify 100% offline execution.
+Open **`[http://127.0.0.1:7860](http://127.0.0.1:7860)`** in your browser. Turn **Wi-Fi off** to verify 100% offline execution.
 
 To reproduce the Part B evaluation runs:
 
@@ -117,4 +117,3 @@ Controlled single-variable experiment across 25 questions ([`eval/questions.csv`
 
 * **Weights:** State Exclusivity (`25%`), Ranking Upside (`20%`), Tech Cohort Scale (`20%`), Placement Ambition (`20%`), Digital/NEP Readiness (`15%`).
 * **Top 5:** Centurion University (`90`), Shoolini University (`89`), Nirma University (`88`), GITAM (`88`), Mahindra University (`87`).
-````[cite: 2]
