@@ -15,7 +15,7 @@ An offline, privacy-first AI assistant running entirely on a single laptop with 
 | **Part A: On-Device Assistant** | [`app.py`](app.py), [`src/ingest.py`](src/ingest.py), [`src/rag.py`](src/rag.py) | Fully local `<4B` RAG app (`qwen2.5:3b` via Ollama + PyMuPDF + FAISS + BM25 + Gradio UI) over the AICTE AI & DS curriculum PDF (`data/syllabus.pdf`). |
 | **Part B: Evaluation Sheet (25 Qs)** | [`eval/questions.csv`](eval/questions.csv), [`eval/results_dense.csv`](eval/results_dense.csv), [`eval/results_hybrid.csv`](eval/results_hybrid.csv), [`src/evaluate.py`](src/evaluate.py) | 10 easy, 10 hard, and 5 unanswerable test questions with model answers, latency, memory, Dense vs. Hybrid RRF comparison, and 3 worst failures. |
 | **Part C: University Scoring Sheet** | [`eval/universities_scored.csv`](eval/universities_scored.csv) | Scored list of 25 private Indian universities using public **NIRF 2025 Engineering** data, weighted for a *"one flagship AI campus per state"* GTM motion. |
-| **Part D: 3-Minute Demo & Pitch Video** | `[Add YouTube / Google Drive Link Here]` | Live offline demo (Wi-Fi visibly turned off) + plain-language pitch to a university Vice Chancellor / CTO on why on-device AI matters. |
+| **Part D: 3-Minute Demo & Pitch Video** | `[[Watch 3-Min Demo & Pitch Video]](https://drive.google.com/file/d/1BtQuXEsnbVzd18BCIvLUCXE9k6ICPPqu/view?usp=sharing)` | Live offline demo (Wi-Fi visibly turned off) + plain-language pitch to a university Vice Chancellor / CTO on why on-device AI matters. |
 | **One-Page Note** | [`ONE_PAGE_NOTE.md`](ONE_PAGE_NOTE.md) | Summary of tools used, time spent, and the Week-One engineering plan with Reducate.ai. |
 
 ---
