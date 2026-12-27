@@ -16,7 +16,7 @@ An offline, privacy-first AI assistant running entirely on a single laptop with 
 | **Part B: Evaluation Sheet (25 Qs)** | [`eval/questions.csv`](eval/questions.csv), [`eval/results_dense.csv`](eval/results_dense.csv), [`eval/results_hybrid.csv`](eval/results_hybrid.csv), [`src/evaluate.py`](src/evaluate.py) | 10 easy, 10 hard, and 5 unanswerable test questions with model answers, latency, memory, Dense vs. Hybrid RRF comparison, and 3 worst failures. |
 | **Part C: University Scoring Sheet** | [`eval/universities_scored.csv`](eval/universities_scored.csv) | Scored list of 25 private Indian universities using public **NIRF 2025 Engineering** data, weighted for a *"one flagship AI campus per state"* GTM motion. |
 | **Part D: 3-Minute Demo & Pitch Video** | `[Add YouTube / Google Drive Link Here]` | Live offline demo (Wi-Fi visibly turned off) + plain-language pitch to a university Vice Chancellor / CTO on why on-device AI matters. |
-| **One-Page Note** | [`one_page_note.md`](one_page_note.md) | Summary of tools used, time spent, and the Week-One engineering plan with Reducate.ai. |
+| **One-Page Note** | [`ONE_PAGE_NOTE.md`](ONE_PAGE_NOTE.md) | Summary of tools used, time spent, and the Week-One engineering plan with Reducate.ai. |
 
 ---
 
@@ -37,7 +37,7 @@ reducate-campus-copilot/
 │   ├── rag.py                  # On-device RAG engine + 3 Reducate campus modes
 │   └── evaluate.py             # Automated 25-question benchmark runner
 ├── app.py                      # Offline Gradio UI
-├── one_page_note.md            # Tools used, time spent & Week-One plan
+├── ONE_PAGE_NOTE.md            # Tools used, time spent & Week-One plan
 ├── requirements.txt            # Python dependencies
 ├── .gitignore
 └── README.md
@@ -59,7 +59,7 @@ reducate-campus-copilot/
 
 ```bash
 # 1. Clone and create virtual environment
-git clone <your-repo-url>
+git clone [https://github.com/Nischoy/reducate-campus-copilot.git](https://github.com/Nischoy/reducate-campus-copilot.git)
 cd reducate-campus-copilot
 python -m venv .venv
 source .venv/Scripts/activate   # Windows Git Bash (or .\.venv\Scripts\Activate.ps1 in PowerShell)
@@ -117,3 +117,4 @@ Controlled single-variable experiment across 25 questions ([`eval/questions.csv`
 
 * **Weights:** State Exclusivity (`25%`), Ranking Upside (`20%`), Tech Cohort Scale (`20%`), Placement Ambition (`20%`), Digital/NEP Readiness (`15%`).
 * **Top 5:** Centurion University (`90`), Shoolini University (`89`), Nirma University (`88`), GITAM (`88`), Mahindra University (`87`).
+````[cite: 2]
